@@ -12,3 +12,6 @@ categories:
   - Méthode
 ---
 
+## Mes canaux de veille
+
+![Carte mentale de mes canaux de veille autour du thème IA × UX/UI × outdoor : plateformes et communautés, sources officielles, événements, magazines et blogs, podcasts et vidéos, presse, personnalités et recherche](/images/canaux-de-veille.png)
