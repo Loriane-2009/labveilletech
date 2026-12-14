@@ -1,6 +1,6 @@
 ---
 title: "Article 3"
-date: 2026-12-17
+date: 2026-12-14T08:30:00+01:00
 draft: false
 slug: article-3
 description: "Titre à définir."
