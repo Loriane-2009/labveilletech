@@ -1,45 +1,18 @@
 main:
+  - name: Accueil
+    pageRef: /
+    weight: 10
+    params:
+      icon: home
+
   - name: Articles
     pageRef: /posts
-    weight: 10
+    weight: 20
     params:
       icon: posts
 
-  - name: Archives
-    pageRef: /archives
-    weight: 20
-    params:
-      icon: archive
-
-  - name: Plus
+  - name: À propos
+    pageRef: /about
     weight: 30
     params:
-      icon: layers
-
-  - name: Catégories
-    weight: 1
-    pageRef: /categories
-    parent: Plus
-    params:
-      icon: categories
-
-  - name: Tags
-    weight: 2
-    pageRef: /tags
-    parent: Plus
-    params:
-      icon: tags
-
-  - name: À propos
-    weight: 3
-    pageRef: /about
-    parent: Plus
-    params:
       icon: about
-
-  - name: Flux RSS
-    url: /index.xml
-    weight: 4
-    parent: Plus
-    params:
-      icon: rss
