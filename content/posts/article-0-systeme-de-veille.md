@@ -12,4 +12,3 @@ categories:
   - Méthode
 ---
 
-*Article en cours de rédaction.*
