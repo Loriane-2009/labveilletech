@@ -6,9 +6,10 @@ slug: systeme-de-veille
 description: "Comment j'organise ma veille : mes sources, mes outils et ma routine."
 summary: "Comment j'organise ma veille : mes sources, mes outils et ma routine."
 tags:
-  - à définir
+  - veille
+  - outils
 categories:
-  - à définir
+  - Méthode
 ---
 
 *Article en cours de rédaction.*
